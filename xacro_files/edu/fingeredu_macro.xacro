@@ -121,13 +121,15 @@
 
             <!-- TODO: these are the interial values from the Solo lower leg
                  link which is similar but not exactly the same to the FingerEdu
-                 lower link. -->
+                 lower link.
+                 https://github.com/open-dynamic-robot-initiative/open_robot_actuator_hardware/blob/master/mechanics/quadruped_robot_8dof_v1/details/quadruped_inertia_parameters.pdf
+            -->
             <inertial>
                 <origin rpy="0 0 0" xyz="0 -0.009 -0.089"/>
                 <mass value="0.03070"/>
-                <inertia ixx="0.00012" ixy="0.00000" ixz="0.00000"
-                                       iyy="0.00012" iyz="0.00000"
-                                                     izz="0.00000" />
+                <inertia ixx="0.00012024" ixy="0.00000000" ixz="0.00000000"
+                                          iyy="0.00012029" iyz="0.00000305"
+                                                           izz="0.00000216" />
             </inertial>
 
         </link>
